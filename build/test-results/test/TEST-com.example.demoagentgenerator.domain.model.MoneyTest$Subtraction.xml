@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="subtraction" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-02-02T21:04:41" hostname="RubenS" time="0.033">
+  <properties/>
+  <testcase name="subtractsSameCurrency()" classname="com.example.demoagentgenerator.domain.model.MoneyTest$Subtraction" time="0.001"/>
+  <testcase name="throwsWhenCurrenciesDiffer()" classname="com.example.demoagentgenerator.domain.model.MoneyTest$Subtraction" time="0.028"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
