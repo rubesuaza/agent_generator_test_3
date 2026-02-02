@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Address" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-02-02T21:04:41" hostname="RubenS" time="0.013">
+  <properties/>
+  <testcase name="sameValuesAreEqual()" classname="com.example.demoagentgenerator.domain.model.AddressTest" time="0.002"/>
+  <testcase name="streetCannotBeNull()" classname="com.example.demoagentgenerator.domain.model.AddressTest" time="0.002"/>
+  <testcase name="createsWithAllFields()" classname="com.example.demoagentgenerator.domain.model.AddressTest" time="0.002"/>
+  <testcase name="countryCannotBeBlank()" classname="com.example.demoagentgenerator.domain.model.AddressTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

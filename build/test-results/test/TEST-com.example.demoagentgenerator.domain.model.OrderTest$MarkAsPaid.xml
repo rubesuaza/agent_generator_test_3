@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mark as paid" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-02T21:04:41" hostname="RubenS" time="0.017">
+  <properties/>
+  <testcase name="canMarkAsPaidWhenTotalExactly10Usd()" classname="com.example.demoagentgenerator.domain.model.OrderTest$MarkAsPaid" time="0.001"/>
+  <testcase name="cannotMarkAsPaidWhenTotalLessThan10Usd()" classname="com.example.demoagentgenerator.domain.model.OrderTest$MarkAsPaid" time="0.012"/>
+  <testcase name="canMarkAsPaidWhenTotalAtLeast10Usd()" classname="com.example.demoagentgenerator.domain.model.OrderTest$MarkAsPaid" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

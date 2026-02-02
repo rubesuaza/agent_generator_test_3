@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="createOrder" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-02T21:04:41" hostname="RubenS" time="0.037">
+  <properties/>
+  <testcase name="createsOrderAndPersistsViaRepository()" classname="com.example.demoagentgenerator.application.services.OrderApplicationServiceTest$CreateOrder" time="0.024"/>
+  <testcase name="usesUsdWhenUnitPriceCurrencyIsNull()" classname="com.example.demoagentgenerator.application.services.OrderApplicationServiceTest$CreateOrder" time="0.004"/>
+  <testcase name="mapsMultipleItemsCorrectly()" classname="com.example.demoagentgenerator.application.services.OrderApplicationServiceTest$CreateOrder" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
